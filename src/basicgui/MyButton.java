@@ -1,0 +1,18 @@
+package basicgui;
+
+
+import java.awt.Color;
+
+import javax.swing.JButton;
+
+public class MyButton extends JButton implements MyButtonInterface {
+
+private static final long serialVersionUID = -4738512682435416771L;
+
+	public MyButton(final String title) {
+		super(title);
+		this.setBackground(Color.DARK_GRAY);
+		this.setForeground(Color.WHITE);
+	}
+	
+}
