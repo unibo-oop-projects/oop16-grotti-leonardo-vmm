@@ -1,0 +1,265 @@
+Found a 18 line (57 tokens) duplication in the following files: 
+Starting at line 28 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\Buy.java
+Starting at line 41 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\ManageSlot.java
+
+  }
+
+  @Override
+  public void run() {
+    init();
+    setGraphics();
+  }
+
+  @Override
+  public void reload() {
+    this.remove(this.getMainPanel());
+    init();
+    setGraphics();
+    this.validate();
+    this.repaint();
+  }
+
+  private void init() {
+=====================================================================
+Found a 7 line (54 tokens) duplication in the following files: 
+Starting at line 117 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\Buy.java
+Starting at line 234 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\NewVm.java
+
+      final ActionListenerHandler actionListenerHandler = new ActionListenerHandler();
+      obj.add(new MainMenu(SupportMethods.getUsername(), SupportMethods.getAuthorization()));
+      actionListenerHandler.buttonHandler(CaseHandler.BACK, obj);
+      obj.clear();
+      obj.add(this);
+      actionListenerHandler.buttonHandler(CaseHandler.CLOSETHIS, obj);
+    });
+=====================================================================
+Found a 5 line (44 tokens) duplication in the following files: 
+Starting at line 94 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\AddProdToSlot.java
+Starting at line 58 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\Buy.java
+
+    final MyPanel sPanel0 = new MyPanel(new BorderLayout());
+    final MyPanel sPanel1 = new MyPanel(new BorderLayout());
+    final MyPanel sPanel2 = new MyPanel(new BorderLayout());
+    final MyPanel sPanel3 = new MyPanel(new BorderLayout());
+    final MyPanel sPanel4 = new MyPanel(null);
+=====================================================================
+Found a 14 line (42 tokens) duplication in the following files: 
+Starting at line 44 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\AddProdToSlot.java
+Starting at line 28 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\Buy.java
+Starting at line 41 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\ManageSlot.java
+
+  }
+
+  @Override
+  public void run() {
+    init();
+    setGraphics();
+  }
+
+  @Override
+  public void reload() {
+    this.remove(this.getMainPanel());
+    init();
+    setGraphics();
+    this.update(this.getMainPanel().getGraphics());
+=====================================================================
+Found a 2 line (41 tokens) duplication in the following files: 
+Starting at line 236 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\handler\ActionListenerHandler.java
+Starting at line 239 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\handler\ActionListenerHandler.java
+
+      final Integer qt = VmList.getMachine((Integer) obj.get(0)).getAllShelf().get(indexOfShelf)
+          .getAllSlot().get((Integer) obj.get(1)).getQt() - 1;
+=====================================================================
+Found a 5 line (38 tokens) duplication in the following files: 
+Starting at line 93 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\AddProdToSlot.java
+Starting at line 126 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\ManageSlot.java
+
+    final List<MyPanel> panelList = new ArrayList<>();
+    final MyPanel sPanel0 = new MyPanel(new BorderLayout());
+    final MyPanel sPanel1 = new MyPanel(new BorderLayout());
+    final MyPanel sPanel2 = new MyPanel(new BorderLayout());
+    final MyPanel sPanel3 = new MyPanel(new BorderLayout());
+=====================================================================
+Found a 7 line (38 tokens) duplication in the following files: 
+Starting at line 118 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\Buy.java
+Starting at line 199 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\ManageSlot.java
+
+      obj.add(new MainMenu(SupportMethods.getUsername(), SupportMethods.getAuthorization()));
+      actionListenerHandler.buttonHandler(CaseHandler.BACK, obj);
+      obj.clear();
+      obj.add(this);
+      actionListenerHandler.buttonHandler(CaseHandler.CLOSETHIS, obj);
+    });
+  }
+=====================================================================
+Found a 5 line (36 tokens) duplication in the following files: 
+Starting at line 134 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\AddProdToSlot.java
+Starting at line 57 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\Buy.java
+
+  private MyPanel prodPanel(final Integer i) {
+    final MyPanel sPanel0 = new MyPanel(null);
+    final MyPanel sPanel1 = new MyPanel(new BorderLayout());
+    final MyPanel sPanel2 = new MyPanel(new BorderLayout());
+    final Label lbl = new Label(SupportMethods.getAllProdList().get(i).getPaName());
+=====================================================================
+Found a 6 line (36 tokens) duplication in the following files: 
+Starting at line 199 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\ManageSlot.java
+Starting at line 235 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\NewVm.java
+
+          SupportMethods.getVm(this.vm).getPosition()));
+      actionListenerHandler.buttonHandler(CaseHandler.BACK, obj);
+      obj.clear();
+      obj.add(this);
+      actionListenerHandler.buttonHandler(CaseHandler.CLOSETHIS, obj);
+    });
+=====================================================================
+Found a 6 line (35 tokens) duplication in the following files: 
+Starting at line 160 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\AddProdToSlot.java
+Starting at line 118 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\Buy.java
+Starting at line 199 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\ManageSlot.java
+
+      obj.add(new ManageSlot(this.vmName, this.shelfIndex));
+      actionListenerHandler.buttonHandler(CaseHandler.BACK, obj);
+      obj.clear();
+      obj.add(this);
+      actionListenerHandler.buttonHandler(CaseHandler.CLOSETHIS, obj);
+    });
+=====================================================================
+Found a 6 line (34 tokens) duplication in the following files: 
+Starting at line 160 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\AddProdToSlot.java
+Starting at line 235 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\NewVm.java
+
+      obj.add(new ManageSlot(this.vmName, this.shelfIndex));
+      actionListenerHandler.buttonHandler(CaseHandler.BACK, obj);
+      obj.clear();
+      obj.add(this);
+      actionListenerHandler.buttonHandler(CaseHandler.CLOSETHIS, obj);
+    });
+=====================================================================
+Found a 6 line (34 tokens) duplication in the following files: 
+Starting at line 102 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\MainMenu.java
+Starting at line 67 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\ManageSlot.java
+
+  }
+
+  private void setGraphics() {
+    final MyPanel mainPanel = new MyPanel(null);
+    mainPanel.setLayout(new BoxLayout(mainPanel, BoxLayout.Y_AXIS));
+    mainPanel.add(this.nik);
+=====================================================================
+Found a 4 line (33 tokens) duplication in the following files: 
+Starting at line 167 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\AddProdToSlot.java
+Starting at line 68 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\CreateShelf.java
+Starting at line 183 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\NewVm.java
+
+      this.btnList.get(i).addActionListener(e -> {
+        final ActionListenerHandler actionListenerHandler = new ActionListenerHandler();
+        final List<Object> obj = new ArrayList<>();
+        obj.add(this.vmName);
+=====================================================================
+Found a 2 line (33 tokens) duplication in the following files: 
+Starting at line 211 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\handler\ActionListenerHandler.java
+Starting at line 263 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\handler\ActionListenerHandler.java
+Starting at line 272 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\handler\ActionListenerHandler.java
+
+    final Slot slot = VmList.getMachine(VmList.getMachineIndex((String) obj.get(0)))
+        .getShelf((Integer) obj.get(1)).getSlot((Integer) obj.get(2));
+=====================================================================
+Found a 4 line (32 tokens) duplication in the following files: 
+Starting at line 157 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\AddProdToSlot.java
+Starting at line 194 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\ManageSlot.java
+
+    this.back.addActionListener(e -> {
+      final ActionListenerHandler actionListenerHandler = new ActionListenerHandler();
+      final List<Object> obj = new ArrayList<>();
+      obj.add(new ManageSlot(this.vmName, this.shelfIndex));
+=====================================================================
+Found a 4 line (32 tokens) duplication in the following files: 
+Starting at line 167 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\AddProdToSlot.java
+Starting at line 68 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\CreateShelf.java
+Starting at line 169 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\NewVm.java
+Starting at line 183 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\NewVm.java
+
+      this.btnList.get(i).addActionListener(e -> {
+        final ActionListenerHandler actionListenerHandler = new ActionListenerHandler();
+        final List<Object> obj = new ArrayList<>();
+        obj.add(this.vmName);
+=====================================================================
+Found a 4 line (31 tokens) duplication in the following files: 
+Starting at line 157 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\AddProdToSlot.java
+Starting at line 167 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\AddProdToSlot.java
+Starting at line 68 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\CreateShelf.java
+Starting at line 194 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\ManageSlot.java
+Starting at line 169 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\NewVm.java
+Starting at line 183 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\NewVm.java
+
+    this.back.addActionListener(e -> {
+      final ActionListenerHandler actionListenerHandler = new ActionListenerHandler();
+      final List<Object> obj = new ArrayList<>();
+      obj.add(new ManageSlot(this.vmName, this.shelfIndex));
+=====================================================================
+Found a 4 line (31 tokens) duplication in the following files: 
+Starting at line 115 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\Buy.java
+Starting at line 103 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\ProductArchetypeManager.java
+
+    this.back.addActionListener(e -> {
+      final List<Object> obj = new ArrayList<>();
+      final ActionListenerHandler actionListenerHandler = new ActionListenerHandler();
+      obj.add(new MainMenu(SupportMethods.getUsername(), SupportMethods.getAuthorization()));
+=====================================================================
+Found a 12 line (31 tokens) duplication in the following files: 
+Starting at line 27 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\CreateShelf.java
+Starting at line 40 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\ManageSlot.java
+
+    this.vm = vm;
+  }
+
+  @Override
+  public void run() {
+    init();
+    setGraphics();
+  }
+
+  @Override
+  public void reload() {
+    this.getMainPanel().removeAll();
+=====================================================================
+Found a 6 line (31 tokens) duplication in the following files: 
+Starting at line 47 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\CreateShelf.java
+Starting at line 66 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\ManageSlot.java
+
+    btnAction();
+  }
+
+  private void setGraphics() {
+    final MyPanel mainPanel = new MyPanel(null);
+    mainPanel.setLayout(new BoxLayout(mainPanel, BoxLayout.Y_AXIS));
+=====================================================================
+Found a 5 line (30 tokens) duplication in the following files: 
+Starting at line 48 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\CreateShelf.java
+Starting at line 102 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\MainMenu.java
+
+  }
+
+  private void setGraphics() {
+    final MyPanel mainPanel = new MyPanel(null);
+    mainPanel.setLayout(new BoxLayout(mainPanel, BoxLayout.Y_AXIS));
+=====================================================================
+Found a 4 line (30 tokens) duplication in the following files: 
+Starting at line 68 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\CreateShelf.java
+Starting at line 209 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\ManageSlot.java
+
+    this.addBtn.addActionListener(e -> {
+      final ActionListenerHandler actionListenerHandler = new ActionListenerHandler();
+      final List<Object> obj = new ArrayList<>();
+      obj.add(this.vm);
+=====================================================================
+Found a 4 line (30 tokens) duplication in the following files: 
+Starting at line 104 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\MainMenu.java
+Starting at line 69 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\ManageSlot.java
+Starting at line 87 of C:\Users\Leonardo Grotti\eclipse-workspace\VendingMachineManager\src\gui\NewVm.java
+
+  private void setGraphics() {
+    final MyPanel mainPanel = new MyPanel(null);
+    mainPanel.setLayout(new BoxLayout(mainPanel, BoxLayout.Y_AXIS));
+    mainPanel.add(this.nik);
